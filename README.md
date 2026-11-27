@@ -56,7 +56,7 @@ l'embarque sont pour ton usage : ne les partage pas, partage ce dépôt.
 
 ## Ce qu'il faut
 
-- Une NumWorks **N0120** ou **N0115** en version officielle **26.4.0** (testé)
+- Une NumWorks **N0120** ou **N0115** en version officielle **26.4.1** (testé)
 - Un câble USB qui transfère les données (pas seulement la charge)
 - Un **Mac** (testé avec une calculatrice) ou un **PC Windows 10/11** (compilé
   et vérifié par GitHub, pas encore essayé avec une calculatrice)
